@@ -43,4 +43,4 @@ I'm perfect for businesses that need:
 ✅ Complete brand identity packages
 ✅ Fast, reliable development with creative flair
 
-📧 **Email:**  
+📧 **Email:**  luuuun900@gmail.com
